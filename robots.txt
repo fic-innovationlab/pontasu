@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://pontasu.ficlab.jp/sitemap.xml
